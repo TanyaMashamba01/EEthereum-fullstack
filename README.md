@@ -1,3 +1,4 @@
+
 ![The Complete Guide to Full Stack Ethereum Development
 
 This codebase goes along with the tutorial [The Complete Guide to Full Stack Ethereum Development]
